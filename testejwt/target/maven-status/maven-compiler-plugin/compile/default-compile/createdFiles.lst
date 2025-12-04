@@ -1,0 +1,11 @@
+com\example\testejwt\controller\ProtectedController.class
+com\example\testejwt\filter\JwtAuthenticationFilter.class
+com\example\testejwt\service\JwtService.class
+com\example\testejwt\TestejwtApplication.class
+com\example\testejwt\dto\LoginRequest.class
+com\example\testejwt\service\CustomUserDetailsService.class
+com\example\testejwt\controller\AuthController.class
+com\example\testejwt\config\SecurityConfig.class
+com\example\testejwt\repository\UserRepository.class
+com\example\testejwt\model\User.class
+com\example\testejwt\service\UserService.class

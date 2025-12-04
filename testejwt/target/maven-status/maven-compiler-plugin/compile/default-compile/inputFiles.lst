@@ -1,0 +1,11 @@
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\config\SecurityConfig.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\controller\AuthController.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\controller\ProtectedController.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\dto\LoginRequest.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\filter\JwtAuthenticationFilter.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\model\User.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\repository\UserRepository.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\service\CustomUserDetailsService.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\service\JwtService.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\service\UserService.java
+C:\Users\Ronan Jorge\eclipse-workspace\testejwt\src\main\java\com\example\testejwt\TestejwtApplication.java
